@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest
+.pytest_cache/
+
+# Databases & Secrets
+*.db
+*.sqlite
+upload_history.db
+client_secrets.json
+token_photos.json
+
+# Tooling
+tools/
+rclone.exe
+
+# VSCode / IDEs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
